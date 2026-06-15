@@ -1,0 +1,78 @@
+    1   man ls
+    2  man ls
+    3  clear
+    4  ls
+    5  clear
+    6  ls
+    7  clear
+    8  ls
+    9  cd
+   10  cd desktop
+   11  ls
+   12  cd ..
+   13  cd documents
+   14  cd ..
+   15  clear
+   16  ls
+   17  cd programdata
+   18  cd ..
+   19  cd ~
+   20  clear
+   21  ls
+   22  cd appdata
+   23  cd test\ data\ far \API
+   24  clear
+   25  cd Desctop
+   26  clear
+   27  cd Desktop
+   28  pwd
+   29  cd ~
+   30  ls
+   31  cd Downloads
+   32  git clone https://github.com/synkovskayana28-bot/HW_10.
+   33  git clone https://github.com/synkovskayana28-bot/HW_10
+   34  cd HW_10
+   35  touch text_ignore.txt
+   36  ls
+   37  encho text_ignore.txt >> .gitignore
+   38  git status
+   39  echo text.ignore.txt >> .gitignore
+   40  git status
+   41  ls -a
+   42  notepad .gitignore
+   43  git status
+   44  clear
+   45  ls
+   46  git status
+   47  git status
+   48  git add
+   49  git commit -m "Task 1 completed"
+   50  git add .
+   51  git add .
+   52  git config --global user.name "Yana Synkovska"
+   53  git add .
+   54  [200~git commit -m "Task 1 completed"~
+   55  git config --global user.email "synkovskayana28@gmail.com"
+   56  gid add .
+   57  git add .
+   58  git commit -m "Task 1 completed"
+   59  git push
+   60  ~/Downloads/HW_10
+   61  touch main_test.txt
+   62  git add .
+   63  git commit -m "Task 2 completed" 
+   64  git push
+   65  git checkout -b develop
+   66  Switched to a new branch 'develop'
+   67  touch develop_text.txt
+   68  git add .
+   69  git commit -m "Create develop file"
+   70  echo "change" >> develop_text.txt
+   71  git status
+   72  git add .
+   73  git commit -m "Update develop file"
+   74  git push -u origin develop
+   75  git checkout main
+   76  git merge develop
+   77  git log --oneline
+   78  history > command_list.csv
